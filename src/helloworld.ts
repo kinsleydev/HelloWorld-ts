@@ -1,3 +1,5 @@
+export { HelloWorldMainLauncherClass };
+
 class HelloWorldMainLauncherClass {
     public constructor (foo: number) {
         this.foo = foo;
